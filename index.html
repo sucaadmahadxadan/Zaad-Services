@@ -1,1 +1,40 @@
+const keys = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "*", "0", "#"];
+const keypad = document.getElementById("keypad");
+const display = document.getElementById("display");
+const modal = document.getElementById("modal");
+
+keys.forEach((k) => {
+  const btn = document.createElement("button");
+  btn.className = "key";
+  btn.textContent = k;
+  btn.addEventListener("click", () => {
+    if (display.textContent === "*888#") {
+      display.textContent = k;
+    } else {
+      display.textContent += k;
+    }
+  });
+  keypad.appendChild(btn);
+});
+
+function backspace() {
+  const current = display.textContent;
+  display.textContent = current.length > 1 ? current.slice(0, -1) : "";
+}
+
+function dial() {
+  const code = display.textContent.trim();
+  modal.style.display = "block";
+  if (code === "*888#") {
+    modal.textContent =
+      "ZAAD Service:\n1. Hubi Hadhaaga\n2. U Wareeji EVC/ZAAD\n3. Bixi Biil\n4. Ku Shubo Hadh\n5. Ka Noqo";
+  } else {
+    modal.textContent = `Wicitaan tijaabo ah: ${code || "Fadlan geli lambar"}`;
+  }
+}
+
+function showMenu() {
+  modal.style.display = "block";
+  modal.textContent = "Taabo *888# kadibna riix badhanka cagaaran.";
+}
 
