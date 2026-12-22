@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZAAD Service</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage">
+    <div class="phone-frame" aria-label="Phone Dialer Simulator">
+      <div class="notch"></div>
+
+      
+        
+<div class="logo">ZAAD</div> 
+<p class="subtitle">ZAAD SERVICES</p> 
+
+      <!-- Shaashadda Dialer-ka (*888#) -->
+      <section id="dialer-screen" class="dialer-screen active">
+        <div class="dial-bar">
+          <span class="dots">⋮</span>
+          <div id="dial-display" class="dial-display">*888#</div>
+          <button type="button" id="backspace-btn" class="mini-btn" title="Tirtir">⌫</button>
+        </div>
+
+        <div class="dial-pad">
+          <button type="button" class="d-key" data-digit="1">1</button>
+          <button type="button" class="d-key" data-digit="2">2</button>
+          <button type="button" class="d-key" data-digit="3">3</button>
+          <button type="button" class="d-key" data-digit="4">4</button>
+          <button type="button" class="d-key" data-digit="5">5</button>
+          <button type="button" class="d-key" data-digit="6">6</button>
+          <button type="button" class="d-key" data-digit="7">7</button>
+          <button type="button" class="d-key" data-digit="8">8</button>
+          <button type="button" class="d-key" data-digit="9">9</button>
+          <button type="button" class="d-key" data-digit="*">*</button>
+          <button type="button" class="d-key" data-digit="0">0</button>
+          <button type="button" class="d-key" data-digit="#">#</button>
+        </div>
+
+        <button type="button" id="call-btn" class="call-btn" title="Wac / Dir">📞</button>
+        <div class="home-bar"></div>
+      </section>
+
+      <!-- USSD Overlay oo gudaha telephone-ka ka furma -->
+      <section id="ussd-overlay" class="ussd-overlay" role="dialog" aria-label="ZAAD Services USSD">
+        <div class="ussd-box">
+          <pre id="ussd-text" class="ussd-text"></pre>
+
+          <input
+            type="text"
+            id="ussd-input"
+            class="ussd-input"
+            inputmode="numeric"
+            autocomplete="off"
+            placeholder="Geli 1-9 ama 00..."
+          />
+
+          <div class="ussd-actions">
+            <button type="button" id="cancel-btn" class="btn cancel">Cancel</button>
+            <div class="divider"></div>
+            <button type="button" id="send-btn" class="btn send">Send</button>
+          </div>
+        </div>
+
+        <!-- Keypad ku dhex jira telephone-ka marka USSD-gu furan yahay -->
+        <div class="ussd-keypad">
+          <button type="button" class="u-key" data-ukey="1">1</button>
+          <button type="button" class="u-key" data-ukey="2">2</button>
+          <button type="button" class="u-key" data-ukey="3">3</button>
+          <button type="button" class="u-key" data-ukey="4">4</button>
+          <button type="button" class="u-key" data-ukey="5">5</button>
+          <button type="button" class="u-key" data-ukey="6">6</button>
+          <button type="button" class="u-key" data-ukey="7">7</button>
+          <button type="button" class="u-key" data-ukey="8">8</button>
+          <button type="button" class="u-key" data-ukey="9">9</button>
+          <button type="button" class="u-key accent" data-ukey="clear">C</button>
+          <button type="button" class="u-key" data-ukey="0">0</button>
+          <button type="button" class="u-key accent" data-ukey="back">⌫</button>
+        </div>
+        <div class="home-bar"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
